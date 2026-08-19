@@ -1,0 +1,20 @@
+﻿.venv/
+venv/
+myenv/
+env/
+node_modules/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+dist/
+build/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.log
+ChromeSetup.exe
+stitch (1).zip
+stitch (1)/
